@@ -17,8 +17,9 @@ test: # test images (optional)
 # Classes
 nc: 3  # E=0, M=1, person=2
 #names:
-#  0: _ignore_
-#  1: E
+#  0: E
+#  1: M
+#  2: person
 names: ['E','M','person']
 
 
